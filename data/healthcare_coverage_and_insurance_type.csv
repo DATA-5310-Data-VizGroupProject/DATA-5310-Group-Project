@@ -1,4 +1,4 @@
-Country,Country Code,Year,Code,Insurance Type,Unit,OBS_Value
+country,country_code,year,code,insurance_type,unit,obs_value
 Argentina,ARG,2010,COVGCMED,Government/compulsory health insurance,PT_POP,84.3
 Argentina,ARG,2021,COVGCMED,Government/compulsory health insurance,PT_POP,85.7
 Argentina,ARG,2010,PHINDUPI,Duplicate voluntary health insurance,PT_POP,10.6
